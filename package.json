@@ -1,0 +1,22 @@
+{
+	"name": "sanity-visual-editing-rolldown-repro",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"description": "Minimal repro: @sanity/visual-editing crashes under the Vite 8 (rolldown) dep optimizer with 'require_dist is not a function'",
+	"scripts": {
+		"dev": "vite",
+		"optimize": "vite optimize --force",
+		"build": "vite build"
+	},
+	"dependencies": {
+		"@sanity/visual-editing": "^5.4.3",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"react-router": "^7.16.0"
+	},
+	"devDependencies": {
+		"rolldown": "1.0.3",
+		"vite": "^8.0.14"
+	}
+}
